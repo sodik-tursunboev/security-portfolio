@@ -3,13 +3,13 @@
 **Sodik Tursunboev** · Application Security & Security Research · Warsaw, Poland
 [sodik.eu](https://sodik.eu) · [linkedin.com/in/sodik-tursunboev](https://linkedin.com/in/sodik-tursunboev) · hello@sodik.eu
 
-Redacted samples of **paid, authorized** security assessments. Clients, products, and all exploitation detail are withheld under confidentiality agreements — everything here is safe to share publicly.
+Redacted samples from freelance security assessments I've carried out for app owners, under authorization. Clients, products, and all exploitation detail are withheld under confidentiality agreements — everything here is safe to share publicly.
 
 ---
 
 ## Engagement 1 — University student-management platform
 
-A **paid, authorized** security assessment of a **university student-management platform** — a chat bot, a web app, an admin panel, a mobile client, and its SQL datastore, handling student personal data. Full source-code review plus dynamic testing in an isolated environment, synthetic data only. Each developer fix was independently re-tested across multiple remediation cycles.
+An authorized security assessment of a **university student-management platform** — a chat bot, a web app, an admin panel, a mobile client, and its SQL datastore, handling student personal data. Full source-code review plus dynamic testing in an isolated environment, synthetic data only. Each developer fix was independently re-tested across multiple remediation cycles.
 
 ### Results
 
@@ -47,7 +47,7 @@ A client-signed completion attestation and a reference from the application owne
 
 ## Engagement 2 — React Native + Supabase mobile app
 
-A **paid, full-scope** penetration test of a **production Expo/React Native + Supabase mobile app**, live on Google Play and the App Store, under signed authorization. Source review, release-APK analysis, and live authenticated back-end testing (Auth/GoTrue, PostgREST RLS, edge functions, Storage, Realtime).
+A full-scope penetration test of a **production Expo/React Native + Supabase mobile app**, live on Google Play and the App Store, under signed authorization. Source review, release-APK analysis, and live authenticated back-end testing (Auth/GoTrue, PostgREST RLS, edge functions, Storage, Realtime).
 
 - **8 findings** — 3 High, 2 Medium, 3 Low — each with a delivered fix.
 - Highlights: an OAuth custom-scheme **token-interception account takeover** (fixed by moving to **PKCE**), client-writable shared content, and an orphaned-but-exposed server function.
