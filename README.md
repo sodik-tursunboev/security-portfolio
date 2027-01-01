@@ -31,7 +31,7 @@ An authorized security assessment of a **university student-management platform*
 Described at a generic, class level only — no client-identifying or exploitation detail.
 
 - **Broken access control — High.** Privileged actions trusted a client-supplied identifier without a server-side ownership check. Fix: centralized server-side authorization on every sensitive endpoint. *Remediated — verified.*
-- **Identity-verification bypass — High.** An identity attribute was validated against a value the same request could influence. Fix: verify against an independent trusted source and require staff review. *Partially remediated.*
+- **Identity-verification bypass — High.** An identity attribute was validated against a value the same request could influence. Fix: verify against an independent trusted source and require staff review. *Remediated — verified.*
 - **Unsafe file processing — High.** File type was inferred from client-supplied data, letting a crafted file reach an unintended processor. Fix: strict format allow-list enforced at decode time, plus resource caps. *Remediated — verified.*
 - **Server-side request forgery — Medium.** The server fetched an input-influenced URL without restricting the destination. Fix: destination host allow-list, fixed scheme/port, no redirects. *Remediated — verified.*
 
